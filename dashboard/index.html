@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Sales Prediction System for Retail Growth - Dashboard</title>
+    <!-- Google Fonts Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-decor radial-1"></div>
+    <div class="background-decor radial-2"></div>
+    
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-logo-section">
+                <div class="logo-icon">AI</div>
+                <div>
+                    <h1 id="dashboard-title">AI Sales Prediction System for Retail Growth</h1>
+                    <p class="subtitle" id="dashboard-subtitle">Superstore Business Intelligence & Forecasting Dashboard</p>
+                </div>
+            </div>
+            <div class="time-badge" id="current-time-badge">
+                <span class="pulse-dot"></span> Forecast Period: FY 2021
+            </div>
+        </header>
+
+        <!-- KPI Row -->
+        <section class="kpi-row" id="kpi-section">
+            <div class="kpi-card" id="kpi-sales-2020">
+                <div class="kpi-icon icon-grey">📊</div>
+                <div class="kpi-details">
+                    <p class="kpi-label">FY 2020 Sales (Hist)</p>
+                    <h3 class="kpi-value" id="val-sales-2020">$0.00</h3>
+                    <p class="kpi-subtext" id="subtext-sales-2020">Actual retail sales</p>
+                </div>
+            </div>
+            
+            <div class="kpi-card highlight-card" id="kpi-sales-2021">
+                <div class="kpi-icon icon-blue">🚀</div>
+                <div class="kpi-details">
+                    <p class="kpi-label">FY 2021 Forecast (ARIMA)</p>
+                    <h3 class="kpi-value" id="val-sales-2021">$0.00</h3>
+                    <p class="kpi-subtext positive" id="subtext-sales-growth">+0.0% Growth YoY</p>
+                </div>
+            </div>
+            
+            <div class="kpi-card" id="kpi-profit-2021">
+                <div class="kpi-icon icon-green">💰</div>
+                <div class="kpi-details">
+                    <p class="kpi-label">FY 2021 Forecast Profit</p>
+                    <h3 class="kpi-value text-green" id="val-profit-2021">$0.00</h3>
+                    <p class="kpi-subtext" id="subtext-margin-2021">Margin: 0.0%</p>
+                </div>
+            </div>
+            
+            <div class="kpi-card danger-card" id="kpi-risk-2021">
+                <div class="kpi-icon icon-red">⚠️</div>
+                <div class="kpi-details">
+                    <p class="kpi-label">Revenue at Risk (Worst Case)</p>
+                    <h3 class="kpi-value text-red" id="val-risk-2021">$0.00</h3>
+                    <p class="kpi-subtext text-red" id="subtext-risk-ratio">Risk Ratio: 0.0%</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Chart Section -->
+        <main class="dashboard-grid">
+            <!-- Forecast Panel (Full Width Grid Area) -->
+            <section class="dashboard-panel panel-large" id="forecast-panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">Sales & Profit Future Projections</h2>
+                    <div class="tab-controls" id="forecast-tab-controls">
+                        <button class="tab-btn active" id="btn-tab-sales" onclick="switchForecastTab('sales')">Sales Forecast</button>
+                        <button class="tab-btn" id="btn-tab-profit" onclick="switchForecastTab('profit')">Profit Forecast</button>
+                    </div>
+                </div>
+                <div class="chart-container" id="forecast-chart-container">
+                    <canvas id="forecastChart"></canvas>
+                </div>
+                <div class="forecast-footer-info" id="model-comparison-info">
+                    <div class="model-info-pill">
+                        <strong>Seasonal ARIMA:</strong> MAE: $9,106.48 | MAPE: 25.79% (Selected)
+                    </div>
+                    <div class="model-info-pill">
+                        <strong>Linear Regression:</strong> MAE: $17,457.73 | MAPE: 54.64% (Trendline)
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seasonal Panel -->
+            <section class="dashboard-panel" id="seasonal-panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">Retail Seasonality & Holiday Impact</h2>
+                </div>
+                <div class="chart-container">
+                    <canvas id="seasonalChart"></canvas>
+                </div>
+                <div class="panel-content-text">
+                    <p><strong>Holiday Rush (Nov-Dec)</strong> generates the highest sales volume due to promotional discounts and shopping seasons, while <strong>Winter Lull (Jan-Feb)</strong> represents a post-holiday demand dip.</p>
+                </div>
+            </section>
+
+            <!-- Category Panel -->
+            <section class="dashboard-panel" id="category-panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">Product Category Explorer</h2>
+                    <div class="category-selectors" id="category-tab-controls">
+                        <select id="select-category" class="custom-select" onchange="updateCategoryDetails(this.value)">
+                            <option value="Technology">Technology</option>
+                            <option value="Office Supplies">Office Supplies</option>
+                            <option value="Furniture">Furniture</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="category-summary-layout">
+                    <div class="category-kpi-block">
+                        <div class="cat-stat">
+                            <span class="cat-stat-label">Sales Share</span>
+                            <span class="cat-stat-val" id="cat-sales-share">0.0%</span>
+                        </div>
+                        <div class="cat-stat">
+                            <span class="cat-stat-label">Net Profit Margin</span>
+                            <span class="cat-stat-val" id="cat-net-margin">0.0%</span>
+                        </div>
+                    </div>
+                    <div class="chart-container-small">
+                        <canvas id="categoryChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Risk Simulation Panel -->
+            <section class="dashboard-panel" id="risk-simulation-panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">Interactive Revenue Risk Simulator</h2>
+                </div>
+                <div class="simulation-layout">
+                    <div class="simulation-controls">
+                        <label for="simulation-slider" class="slider-label">
+                            Decline from Baseline: <span id="decline-percentage-label">0%</span>
+                        </label>
+                        <input type="range" id="simulation-slider" class="range-slider" min="0" max="50" value="0" step="5" oninput="runSimulation(this.value)">
+                        <p class="helper-text">Simulate market downturns or supply chain disruptions to forecast the impact on cash flow.</p>
+                    </div>
+                    <div class="simulation-results">
+                        <div class="sim-metric danger">
+                            <span class="sim-label">Projected Sales Impact</span>
+                            <span class="sim-val" id="sim-sales-val">$0.00</span>
+                        </div>
+                        <div class="sim-metric">
+                            <span class="sim-label">Working Capital Deficit</span>
+                            <span class="sim-val" id="sim-deficit-val">$0.00</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Profit-Loss Insights Panel -->
+            <section class="dashboard-panel" id="loss-insights-panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">Revenue Leakage & Profit-Loss Risk</h2>
+                </div>
+                <div class="loss-insights-layout">
+                    <div class="loss-summary-stats">
+                        <div class="loss-stat-pill">
+                            <span class="loss-pill-label">Total Losses</span>
+                            <span class="loss-pill-val text-red" id="val-total-loss">$0.00</span>
+                        </div>
+                        <div class="loss-stat-pill">
+                            <span class="loss-pill-label">Leakage Ratio</span>
+                            <span class="loss-pill-val" id="val-leakage-ratio">0.0%</span>
+                        </div>
+                    </div>
+                    <h4 class="table-caption">Top 5 Loss-Making Product Sub-Categories</h4>
+                    <table class="data-table" id="loss-table">
+                        <thead>
+                            <tr>
+                                <th>Sub-Category</th>
+                                <th>Cumulative Net Loss</th>
+                                <th>Historical Sales</th>
+                            </tr>
+                        </thead>
+                        <tbody id="loss-table-body">
+                            <!-- Populated dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+        
+        <footer class="app-footer">
+            <p>&copy; 2026 Retail Intelligence Group. Built as a Business Intelligence Analyst Project.</p>
+        </footer>
+    </div>
+
+    <!-- Main JS Application script -->
+    <script src="app.js"></script>
+</body>
+</html>

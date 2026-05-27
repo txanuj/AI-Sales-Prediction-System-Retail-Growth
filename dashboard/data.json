@@ -1,0 +1,1047 @@
+{
+    "kpis": {
+        "sales_2020": 733215.2551999999,
+        "profit_2020": 93439.2696,
+        "margin_2020": 12.743770528139445,
+        "sales_2021_forecast": 878503.4646851012,
+        "profit_2021_forecast": 119003.254433109,
+        "margin_2021_forecast": 13.546133762348406,
+        "sales_2021_lower": 505978.4866289062,
+        "sales_2021_upper": 1251028.4427412965,
+        "sales_growth_pct": 19.81521912626748,
+        "profit_growth_pct": 27.35893050378575,
+        "revenue_at_risk": 372524.97805619496,
+        "risk_ratio_pct": 42.40449731063112
+    },
+    "monthly_series": [
+        {
+            "date": "2017-01-01",
+            "type": "Historical",
+            "sales_actual": 14236.895,
+            "profit_actual": 2450.1907,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 14236.895,
+            "sales_upper": 14236.895,
+            "profit_lower": 2450.1907,
+            "profit_upper": 2450.1907
+        },
+        {
+            "date": "2017-02-01",
+            "type": "Historical",
+            "sales_actual": 4519.892,
+            "profit_actual": 862.3084,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 4519.892,
+            "sales_upper": 4519.892,
+            "profit_lower": 862.3084,
+            "profit_upper": 862.3084
+        },
+        {
+            "date": "2017-03-01",
+            "type": "Historical",
+            "sales_actual": 55691.009,
+            "profit_actual": 498.7298999999997,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 55691.009,
+            "sales_upper": 55691.009,
+            "profit_lower": 498.7298999999997,
+            "profit_upper": 498.7298999999997
+        },
+        {
+            "date": "2017-04-01",
+            "type": "Historical",
+            "sales_actual": 28295.345,
+            "profit_actual": 3488.8352,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 28295.345,
+            "sales_upper": 28295.345,
+            "profit_lower": 3488.8352,
+            "profit_upper": 3488.8352
+        },
+        {
+            "date": "2017-05-01",
+            "type": "Historical",
+            "sales_actual": 23648.287,
+            "profit_actual": 2738.7096,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 23648.287,
+            "sales_upper": 23648.287,
+            "profit_lower": 2738.7096,
+            "profit_upper": 2738.7096
+        },
+        {
+            "date": "2017-06-01",
+            "type": "Historical",
+            "sales_actual": 34595.1276,
+            "profit_actual": 4976.5244,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 34595.1276,
+            "sales_upper": 34595.1276,
+            "profit_lower": 4976.5244,
+            "profit_upper": 4976.5244
+        },
+        {
+            "date": "2017-07-01",
+            "type": "Historical",
+            "sales_actual": 33946.393,
+            "profit_actual": -841.4826000000004,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 33946.393,
+            "sales_upper": 33946.393,
+            "profit_lower": -841.4826000000004,
+            "profit_upper": -841.4826000000004
+        },
+        {
+            "date": "2017-08-01",
+            "type": "Historical",
+            "sales_actual": 27909.4685,
+            "profit_actual": 5318.105,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 27909.4685,
+            "sales_upper": 27909.4685,
+            "profit_lower": 5318.105,
+            "profit_upper": 5318.105
+        },
+        {
+            "date": "2017-09-01",
+            "type": "Historical",
+            "sales_actual": 81777.3508,
+            "profit_actual": 8328.0994,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 81777.3508,
+            "sales_upper": 81777.3508,
+            "profit_lower": 8328.0994,
+            "profit_upper": 8328.0994
+        },
+        {
+            "date": "2017-10-01",
+            "type": "Historical",
+            "sales_actual": 31453.393,
+            "profit_actual": 3448.2573,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 31453.393,
+            "sales_upper": 31453.393,
+            "profit_lower": 3448.2573,
+            "profit_upper": 3448.2573
+        },
+        {
+            "date": "2017-11-01",
+            "type": "Historical",
+            "sales_actual": 78628.7167,
+            "profit_actual": 9292.1269,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 78628.7167,
+            "sales_upper": 78628.7167,
+            "profit_lower": 9292.1269,
+            "profit_upper": 9292.1269
+        },
+        {
+            "date": "2017-12-01",
+            "type": "Historical",
+            "sales_actual": 69545.6205,
+            "profit_actual": 8983.5699,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 69545.6205,
+            "sales_upper": 69545.6205,
+            "profit_lower": 8983.5699,
+            "profit_upper": 8983.5699
+        },
+        {
+            "date": "2018-01-01",
+            "type": "Historical",
+            "sales_actual": 18174.0756,
+            "profit_actual": -3281.007,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 18174.0756,
+            "sales_upper": 18174.0756,
+            "profit_lower": -3281.007,
+            "profit_upper": -3281.007
+        },
+        {
+            "date": "2018-02-01",
+            "type": "Historical",
+            "sales_actual": 11951.411,
+            "profit_actual": 2813.8508,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 11951.411,
+            "sales_upper": 11951.411,
+            "profit_lower": 2813.8508,
+            "profit_upper": 2813.8508
+        },
+        {
+            "date": "2018-03-01",
+            "type": "Historical",
+            "sales_actual": 38726.252,
+            "profit_actual": 9732.0978,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 38726.252,
+            "sales_upper": 38726.252,
+            "profit_lower": 9732.0978,
+            "profit_upper": 9732.0978
+        },
+        {
+            "date": "2018-04-01",
+            "type": "Historical",
+            "sales_actual": 34195.2085,
+            "profit_actual": 4187.4962,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 34195.2085,
+            "sales_upper": 34195.2085,
+            "profit_lower": 4187.4962,
+            "profit_upper": 4187.4962
+        },
+        {
+            "date": "2018-05-01",
+            "type": "Historical",
+            "sales_actual": 30131.6865,
+            "profit_actual": 4667.869,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 30131.6865,
+            "sales_upper": 30131.6865,
+            "profit_lower": 4667.869,
+            "profit_upper": 4667.869
+        },
+        {
+            "date": "2018-06-01",
+            "type": "Historical",
+            "sales_actual": 24797.292,
+            "profit_actual": 3335.5572,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 24797.292,
+            "sales_upper": 24797.292,
+            "profit_lower": 3335.5572,
+            "profit_upper": 3335.5572
+        },
+        {
+            "date": "2018-07-01",
+            "type": "Historical",
+            "sales_actual": 28765.325,
+            "profit_actual": 3288.6483,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 28765.325,
+            "sales_upper": 28765.325,
+            "profit_lower": 3288.6483,
+            "profit_upper": 3288.6483
+        },
+        {
+            "date": "2018-08-01",
+            "type": "Historical",
+            "sales_actual": 36898.3322,
+            "profit_actual": 5355.8084,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 36898.3322,
+            "sales_upper": 36898.3322,
+            "profit_lower": 5355.8084,
+            "profit_upper": 5355.8084
+        },
+        {
+            "date": "2018-09-01",
+            "type": "Historical",
+            "sales_actual": 64595.918,
+            "profit_actual": 8209.162699999999,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 64595.918,
+            "sales_upper": 64595.918,
+            "profit_lower": 8209.162699999999,
+            "profit_upper": 8209.162699999999
+        },
+        {
+            "date": "2018-10-01",
+            "type": "Historical",
+            "sales_actual": 31404.9235,
+            "profit_actual": 2817.366,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 31404.9235,
+            "sales_upper": 31404.9235,
+            "profit_lower": 2817.366,
+            "profit_upper": 2817.366
+        },
+        {
+            "date": "2018-11-01",
+            "type": "Historical",
+            "sales_actual": 75972.5635,
+            "profit_actual": 12474.7884,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 75972.5635,
+            "sales_upper": 75972.5635,
+            "profit_lower": 12474.7884,
+            "profit_upper": 12474.7884
+        },
+        {
+            "date": "2018-12-01",
+            "type": "Historical",
+            "sales_actual": 74919.5212,
+            "profit_actual": 8016.9659,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 74919.5212,
+            "sales_upper": 74919.5212,
+            "profit_lower": 8016.9659,
+            "profit_upper": 8016.9659
+        },
+        {
+            "date": "2019-01-01",
+            "type": "Historical",
+            "sales_actual": 18542.491,
+            "profit_actual": 2824.8233,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 18542.491,
+            "sales_upper": 18542.491,
+            "profit_lower": 2824.8233,
+            "profit_upper": 2824.8233
+        },
+        {
+            "date": "2019-02-01",
+            "type": "Historical",
+            "sales_actual": 22978.815,
+            "profit_actual": 5004.5795,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 22978.815,
+            "sales_upper": 22978.815,
+            "profit_lower": 5004.5795,
+            "profit_upper": 5004.5795
+        },
+        {
+            "date": "2019-03-01",
+            "type": "Historical",
+            "sales_actual": 51715.875,
+            "profit_actual": 3611.968,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 51715.875,
+            "sales_upper": 51715.875,
+            "profit_lower": 3611.968,
+            "profit_upper": 3611.968
+        },
+        {
+            "date": "2019-04-01",
+            "type": "Historical",
+            "sales_actual": 38750.039,
+            "profit_actual": 2977.8149,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 38750.039,
+            "sales_upper": 38750.039,
+            "profit_lower": 2977.8149,
+            "profit_upper": 2977.8149
+        },
+        {
+            "date": "2019-05-01",
+            "type": "Historical",
+            "sales_actual": 56987.728,
+            "profit_actual": 8662.1464,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 56987.728,
+            "sales_upper": 56987.728,
+            "profit_lower": 8662.1464,
+            "profit_upper": 8662.1464
+        },
+        {
+            "date": "2019-06-01",
+            "type": "Historical",
+            "sales_actual": 40344.534,
+            "profit_actual": 4750.3781,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 40344.534,
+            "sales_upper": 40344.534,
+            "profit_lower": 4750.3781,
+            "profit_upper": 4750.3781
+        },
+        {
+            "date": "2019-07-01",
+            "type": "Historical",
+            "sales_actual": 39261.963,
+            "profit_actual": 4432.8779,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 39261.963,
+            "sales_upper": 39261.963,
+            "profit_lower": 4432.8779,
+            "profit_upper": 4432.8779
+        },
+        {
+            "date": "2019-08-01",
+            "type": "Historical",
+            "sales_actual": 31115.3743,
+            "profit_actual": 2062.0693,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 31115.3743,
+            "sales_upper": 31115.3743,
+            "profit_lower": 2062.0693,
+            "profit_upper": 2062.0693
+        },
+        {
+            "date": "2019-09-01",
+            "type": "Historical",
+            "sales_actual": 73410.0249,
+            "profit_actual": 9328.6576,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 73410.0249,
+            "sales_upper": 73410.0249,
+            "profit_lower": 9328.6576,
+            "profit_upper": 9328.6576
+        },
+        {
+            "date": "2019-10-01",
+            "type": "Historical",
+            "sales_actual": 59687.745,
+            "profit_actual": 16243.1425,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 59687.745,
+            "sales_upper": 59687.745,
+            "profit_lower": 16243.1425,
+            "profit_upper": 16243.1425
+        },
+        {
+            "date": "2019-11-01",
+            "type": "Historical",
+            "sales_actual": 79411.9658,
+            "profit_actual": 4011.4075,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 79411.9658,
+            "sales_upper": 79411.9658,
+            "profit_lower": 4011.4075,
+            "profit_upper": 4011.4075
+        },
+        {
+            "date": "2019-12-01",
+            "type": "Historical",
+            "sales_actual": 96999.043,
+            "profit_actual": 17885.3093,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 96999.043,
+            "sales_upper": 96999.043,
+            "profit_lower": 17885.3093,
+            "profit_upper": 17885.3093
+        },
+        {
+            "date": "2020-01-01",
+            "type": "Historical",
+            "sales_actual": 43971.374,
+            "profit_actual": 7140.4391,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 43971.374,
+            "sales_upper": 43971.374,
+            "profit_lower": 7140.4391,
+            "profit_upper": 7140.4391
+        },
+        {
+            "date": "2020-02-01",
+            "type": "Historical",
+            "sales_actual": 20301.1334,
+            "profit_actual": 1613.872,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 20301.1334,
+            "sales_upper": 20301.1334,
+            "profit_lower": 1613.872,
+            "profit_upper": 1613.872
+        },
+        {
+            "date": "2020-03-01",
+            "type": "Historical",
+            "sales_actual": 58872.3528,
+            "profit_actual": 14751.8915,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 58872.3528,
+            "sales_upper": 58872.3528,
+            "profit_lower": 14751.8915,
+            "profit_upper": 14751.8915
+        },
+        {
+            "date": "2020-04-01",
+            "type": "Historical",
+            "sales_actual": 36521.5361,
+            "profit_actual": 933.2900000000002,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 36521.5361,
+            "sales_upper": 36521.5361,
+            "profit_lower": 933.2900000000002,
+            "profit_upper": 933.2900000000002
+        },
+        {
+            "date": "2020-05-01",
+            "type": "Historical",
+            "sales_actual": 44261.1102,
+            "profit_actual": 6342.5828,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 44261.1102,
+            "sales_upper": 44261.1102,
+            "profit_lower": 6342.5828,
+            "profit_upper": 6342.5828
+        },
+        {
+            "date": "2020-06-01",
+            "type": "Historical",
+            "sales_actual": 52981.7257,
+            "profit_actual": 8223.3357,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 52981.7257,
+            "sales_upper": 52981.7257,
+            "profit_lower": 8223.3357,
+            "profit_upper": 8223.3357
+        },
+        {
+            "date": "2020-07-01",
+            "type": "Historical",
+            "sales_actual": 45264.416,
+            "profit_actual": 6952.6212,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 45264.416,
+            "sales_upper": 45264.416,
+            "profit_lower": 6952.6212,
+            "profit_upper": 6952.6212
+        },
+        {
+            "date": "2020-08-01",
+            "type": "Historical",
+            "sales_actual": 63120.888,
+            "profit_actual": 9040.9557,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 63120.888,
+            "sales_upper": 63120.888,
+            "profit_lower": 9040.9557,
+            "profit_upper": 9040.9557
+        },
+        {
+            "date": "2020-09-01",
+            "type": "Historical",
+            "sales_actual": 87866.652,
+            "profit_actual": 10991.5556,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 87866.652,
+            "sales_upper": 87866.652,
+            "profit_lower": 10991.5556,
+            "profit_upper": 10991.5556
+        },
+        {
+            "date": "2020-10-01",
+            "type": "Historical",
+            "sales_actual": 77776.9232,
+            "profit_actual": 9275.2755,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 77776.9232,
+            "sales_upper": 77776.9232,
+            "profit_lower": 9275.2755,
+            "profit_upper": 9275.2755
+        },
+        {
+            "date": "2020-11-01",
+            "type": "Historical",
+            "sales_actual": 118447.825,
+            "profit_actual": 9690.1037,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 118447.825,
+            "sales_upper": 118447.825,
+            "profit_lower": 9690.1037,
+            "profit_upper": 9690.1037
+        },
+        {
+            "date": "2020-12-01",
+            "type": "Historical",
+            "sales_actual": 83829.3188,
+            "profit_actual": 8483.346800000001,
+            "sales_forecast": null,
+            "profit_forecast": null,
+            "sales_lr": null,
+            "sales_lower": 83829.3188,
+            "sales_upper": 83829.3188,
+            "profit_lower": 8483.346800000001,
+            "profit_upper": 8483.346800000001
+        },
+        {
+            "date": "2021-01-01",
+            "type": "Forecast",
+            "sales_actual": null,
+            "profit_actual": null,
+            "sales_forecast": 46537.44646651503,
+            "profit_forecast": 7060.701609241,
+            "sales_lr": 69957.53579787233,
+            "sales_lower": 17287.228568780018,
+            "sales_upper": 75787.66436425004,
+            "profit_lower": -4605.06746625893,
+            "profit_upper": 18726.47068474093
+        },
+        {
+            "date": "2021-02-01",
+            "type": "Forecast",
+            "sales_actual": null,
+            "profit_actual": null,
+            "sales_forecast": 41109.30723910299,
+            "profit_forecast": 7516.530651762698,
+            "sales_lr": 70859.54333018346,
+            "sales_lower": 10940.852444199729,
+            "sales_upper": 71277.76203400626,
+            "profit_lower": -4597.2074779626055,
+            "profit_upper": 19630.268781488
+        },
+        {
+            "date": "2021-03-01",
+            "type": "Forecast",
+            "sales_actual": null,
+            "profit_actual": null,
+            "sales_forecast": 73653.45401522127,
+            "profit_forecast": 9335.288683049836,
+            "sales_lr": 71761.55086249457,
+            "sales_lower": 43214.62559351676,
+            "sales_upper": 104092.2824369258,
+            "profit_lower": -3059.0578297577576,
+            "profit_upper": 21729.63519585743
+        },
+        {
+            "date": "2021-04-01",
+            "type": "Forecast",
+            "sales_actual": null,
+            "profit_actual": null,
+            "sales_forecast": 58344.4287057996,
+            "profit_forecast": 7822.592083490017,
+            "sales_lr": 72663.55839480567,
+            "sales_lower": 27700.670867211524,
+            "sales_upper": 88988.18654438769,
+            "profit_lower": -4566.894723127576,
+            "profit_upper": 20212.07889010761
+        },
+        {
+            "date": "2021-05-01",
+            "type": "Forecast",
+            "sales_actual": null,
+            "profit_actual": null,
+            "sales_forecast": 68448.3926690309,
+            "profit_forecast": 10088.993072983782,
+            "sales_lr": 73565.5659271168,
+            "sales_lower": 37609.86984469672,
+            "sales_upper": 99286.91549336509,
+            "profit_lower": -2353.7703792966604,
+            "profit_upper": 22531.756525264223
+        },
+        {
+            "date": "2021-06-01",
+            "type": "Forecast",
+            "sales_actual": null,
+            "profit_actual": null,
+            "sales_forecast": 63658.19558212356,
+            "profit_forecast": 8720.757131287592,
+            "sales_lr": 74467.57345942792,
+            "sales_lower": 32627.42346988509,
+            "sales_upper": 94688.96769436204,
+            "profit_lower": -3743.796957015689,
+            "profit_upper": 21185.311219590872
+        },
+        {
+            "date": "2021-07-01",
+            "type": "Forecast",
+            "sales_actual": null,
+            "profit_actual": null,
+            "sales_forecast": 61068.50221679911,
+            "profit_forecast": 7790.634679742595,
+            "sales_lr": 75369.58099173903,
+            "sales_lower": 29846.834179644284,
+            "sales_upper": 92290.17025395393,
+            "profit_lower": -4707.529067682518,
+            "profit_upper": 20288.79842716771
+        },
+        {
+            "date": "2021-08-01",
+            "type": "Forecast",
+            "sales_actual": null,
+            "profit_actual": null,
+            "sales_forecast": 64389.04141459691,
+            "profit_forecast": 8452.160879632884,
+            "sales_lr": 76271.58852405014,
+            "sales_lower": 32977.63378751805,
+            "sales_upper": 95800.44904167578,
+            "profit_lower": -4075.538930433222,
+            "profit_upper": 20979.860689698988
+        },
+        {
+            "date": "2021-09-01",
+            "type": "Forecast",
+            "sales_actual": null,
+            "profit_actual": null,
+            "sales_forecast": 98270.09726748565,
+            "profit_forecast": 12342.978126383949,
+            "sales_lr": 77173.59605636126,
+            "sales_lower": 66670.05511928449,
+            "sales_upper": 129870.1394156868,
+            "profit_lower": -217.1419379544841,
+            "profit_upper": 24903.098190722383
+        },
+        {
+            "date": "2021-10-01",
+            "type": "Forecast",
+            "sales_actual": null,
+            "profit_actual": null,
+            "sales_forecast": 81677.0601239644,
+            "profit_forecast": 12931.005980201871,
+            "sales_lr": 78075.60358867238,
+            "sales_lower": 49889.45923499945,
+            "sales_upper": 113464.66101292935,
+            "profit_lower": 337.680853218968,
+            "profit_upper": 25524.33110718478
+        },
+        {
+            "date": "2021-11-01",
+            "type": "Forecast",
+            "sales_actual": null,
+            "profit_actual": null,
+            "sales_forecast": 112907.83808700548,
+            "profit_forecast": 11568.55323015852,
+            "sales_lr": 78977.61112098349,
+            "sales_lower": 80933.72808723815,
+            "sales_upper": 144881.9480867728,
+            "profit_lower": -1060.6311356795975,
+            "profit_upper": 24197.73759599664
+        },
+        {
+            "date": "2021-12-01",
+            "type": "Forecast",
+            "sales_actual": null,
+            "profit_actual": null,
+            "sales_forecast": 108439.7008974563,
+            "profit_forecast": 15373.058305174254,
+            "sales_lr": 79879.6186532946,
+            "sales_lower": 76280.10543193197,
+            "sales_upper": 140599.29636298065,
+            "profit_lower": 2704.6449722197685,
+            "profit_upper": 28041.47163812874
+        }
+    ],
+    "yearly_series": [
+        {
+            "year": 2017,
+            "type": "Historical",
+            "sales": 484247.4981,
+            "profit": 49543.9741,
+            "sales_lr": 484247.4981,
+            "sales_lower": 484247.4981,
+            "sales_upper": 484247.4981
+        },
+        {
+            "year": 2018,
+            "type": "Historical",
+            "sales": 470532.509,
+            "profit": 61618.6037,
+            "sales_lr": 470532.509,
+            "sales_lower": 470532.509,
+            "sales_upper": 470532.509
+        },
+        {
+            "year": 2019,
+            "type": "Historical",
+            "sales": 609205.598,
+            "profit": 81795.1743,
+            "sales_lr": 609205.598,
+            "sales_lower": 609205.598,
+            "sales_upper": 609205.598
+        },
+        {
+            "year": 2020,
+            "type": "Historical",
+            "sales": 733215.2552,
+            "profit": 93439.2696,
+            "sales_lr": 733215.2552,
+            "sales_lower": 733215.2552,
+            "sales_upper": 733215.2552
+        },
+        {
+            "year": 2021,
+            "type": "ARIMA Forecast",
+            "sales": 878503.4646851012,
+            "profit": 119003.254433109,
+            "sales_lr": 899022.9267070015,
+            "sales_lower": 505978.4866289062,
+            "sales_upper": 1251028.4427412965
+        }
+    ],
+    "categories": {
+        "Furniture": {
+            "sales": 741999.7953,
+            "profit": 18451.2728,
+            "margin": 2.4866951334588867,
+            "sub_categories": [
+                {
+                    "sub_category": "Chairs",
+                    "sales": 328449.103,
+                    "profit": 26590.1663,
+                    "margin": 4.38996295438759
+                },
+                {
+                    "sub_category": "Tables",
+                    "sales": 206965.532,
+                    "profit": -17725.4811,
+                    "margin": -14.7726526347216
+                },
+                {
+                    "sub_category": "Bookcases",
+                    "sales": 114879.9963,
+                    "profit": -3472.556,
+                    "margin": -12.66400683080249
+                },
+                {
+                    "sub_category": "Furnishings",
+                    "sales": 91705.164,
+                    "profit": 13059.1436,
+                    "margin": 13.70663531870428
+                }
+            ]
+        },
+        "Office Supplies": {
+            "sales": 719047.032,
+            "profit": 122490.8008,
+            "margin": 17.035158390028652,
+            "sub_categories": [
+                {
+                    "sub_category": "Storage",
+                    "sales": 223843.608,
+                    "profit": 21278.8264,
+                    "margin": 8.91134751773049
+                },
+                {
+                    "sub_category": "Binders",
+                    "sales": 203412.733,
+                    "profit": 30221.7633,
+                    "margin": -19.95950973954913
+                },
+                {
+                    "sub_category": "Appliances",
+                    "sales": 107532.161,
+                    "profit": 18138.0054,
+                    "margin": -15.686933714830708
+                },
+                {
+                    "sub_category": "Paper",
+                    "sales": 78479.206,
+                    "profit": 34053.5693,
+                    "margin": 42.560036496350364
+                },
+                {
+                    "sub_category": "Supplies",
+                    "sales": 46673.538,
+                    "profit": -1189.0995,
+                    "margin": 11.20394736842105
+                },
+                {
+                    "sub_category": "Art",
+                    "sales": 27118.792,
+                    "profit": 6527.787,
+                    "margin": 25.16457286432161
+                },
+                {
+                    "sub_category": "Envelopes",
+                    "sales": 16476.402,
+                    "profit": 6964.1767,
+                    "margin": 42.31397637795275
+                },
+                {
+                    "sub_category": "Labels",
+                    "sales": 12486.312,
+                    "profit": 5546.254,
+                    "margin": 42.96634615384616
+                },
+                {
+                    "sub_category": "Fasteners",
+                    "sales": 3024.28,
+                    "profit": 949.5182,
+                    "margin": 29.917050691244242
+                }
+            ]
+        },
+        "Technology": {
+            "sales": 836154.033,
+            "profit": 145454.9481,
+            "margin": 17.395712076891936,
+            "sub_categories": [
+                {
+                    "sub_category": "Phones",
+                    "sales": 330007.054,
+                    "profit": 44515.7306,
+                    "margin": 11.92219722534683
+                },
+                {
+                    "sub_category": "Machines",
+                    "sales": 189238.631,
+                    "profit": 3384.7569,
+                    "margin": -7.20262249827467
+                },
+                {
+                    "sub_category": "Accessories",
+                    "sales": 167380.318,
+                    "profit": 41936.6357,
+                    "margin": 21.82096774193548
+                },
+                {
+                    "sub_category": "Copiers",
+                    "sales": 149528.03,
+                    "profit": 55617.8249,
+                    "margin": 31.71936274509804
+                }
+            ]
+        }
+    },
+    "seasons": [
+        {
+            "season": "Holiday Rush",
+            "sales": 677754.5745,
+            "profit": 78837.6184,
+            "margin": 12.45320133273977,
+            "transactions": 2879
+        },
+        {
+            "season": "Spring Reset",
+            "sales": 497796.4291,
+            "profit": 62593.4313,
+            "margin": 10.79560632487796,
+            "transactions": 2099
+        },
+        {
+            "season": "Back-to-School",
+            "sales": 466694.0087,
+            "profit": 58634.4137,
+            "margin": 13.87102983119934,
+            "transactions": 2089
+        },
+        {
+            "season": "Summer Peak",
+            "sales": 299956.7763,
+            "profit": 35118.4602,
+            "margin": 11.52796409383655,
+            "transactions": 1427
+        },
+        {
+            "season": "Autumn Transition",
+            "sales": 200322.9847,
+            "profit": 31784.0413,
+            "margin": 10.088203372517091,
+            "transactions": 819
+        },
+        {
+            "season": "Winter Lull",
+            "sales": 154676.087,
+            "profit": 19429.0568,
+            "margin": 11.80583319965284,
+            "transactions": 681
+        }
+    ],
+    "risk_insights": {
+        "total_loss_amount": -156131.2857,
+        "loss_transaction_count": 1871,
+        "loss_count_ratio": 18.721232739643785,
+        "loss_sales_ratio": 20.403403241751782,
+        "top_loss_subcategories": [
+            {
+                "sub_category": "Binders",
+                "loss": -38510.4964,
+                "sales": 36140.613
+            },
+            {
+                "sub_category": "Tables",
+                "loss": -32412.1483,
+                "sales": 104978.546
+            },
+            {
+                "sub_category": "Machines",
+                "loss": -30118.6682,
+                "sales": 72456.253
+            },
+            {
+                "sub_category": "Bookcases",
+                "loss": -12152.206,
+                "sales": 48072.7408
+            },
+            {
+                "sub_category": "Chairs",
+                "loss": -9880.8413,
+                "sales": 91988.456
+            }
+        ]
+    }
+}
